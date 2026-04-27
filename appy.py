@@ -1,4 +1,3 @@
-# Дан двумерный массив (список списков)
 matrix = [
     [3, 2, 1],
     [1, 5, 2],
@@ -9,7 +8,7 @@ print("Исходный массив:")
 for i in range(len(matrix)):
     print(matrix[i])
 
-n = len(matrix)  # количество строк
+n = len(matrix)  
 
 for i in range(n - 1):
     for j in range(n - 1 - i):
